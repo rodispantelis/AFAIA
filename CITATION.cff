@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use AFAIA in your research, please cite the associated papers."
+title: "AFAIA - Agentic Framework for AI-driven Analysis"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: Apache-2.0
+repository-code: "https://github.com/rodispantelis/AFAIA"
+authors:
+  - family-names: "Rodis"
+    given-names: "Panteleimon"
+
+preferred-citation:
+  type: article
+  title: "Towards automated data analysis: A guided framework for LLM-based risk estimation"
+  authors:
+    - family-names: "Rodis"
+      given-names: "Panteleimon"
+      orcid: "https://orcid.org/0000-0001-9169-8202"
+  doi: "10.48550/arXiv.2603.04631"
+  url: "https://arxiv.org/abs/2603.04631"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2603.04631"
+    - type: other
+      value: "arXiv:2603.04631"
+  year: 2026
+  month: 3

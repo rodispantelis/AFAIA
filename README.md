@@ -1,2 +1,2 @@
-# AF*AI*A
+# AFAIA
 

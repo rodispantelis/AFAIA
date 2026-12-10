@@ -1,0 +1,5 @@
+Provider: Gemini
+Model: gemini-4-hydrogen
+workspace: "../risk_analysis"
+metadata: "../metadata"
+dataset: "../dataset"

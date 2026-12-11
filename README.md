@@ -54,7 +54,7 @@ json-repair
 ```
 **_Modify the .env file to set as an environmental variable the API key for the model that will be used._**
 
-Currently the framework is extensively tested with Gemini 4 neon and hydrogen models.
+Currently the framework supports models of Google, OpenAI and Anthropic and is extensively tested with Gemini 4 neon and hydrogen models.
 
 Customize **settings.txt** to suit your setup. If the dataset is in a database server, prompt the code generation agent to generate scripts that can connect to the database or manually modify the generated code. Do not add connection settings in the settings.txt. 
 

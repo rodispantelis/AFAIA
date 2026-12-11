@@ -6,4 +6,4 @@
 
 **stage4_analyst_agent.py**. Stage 4 agent: Consensus voting script & conclusive risk report.
 
-**orchestrator_agent.py**. Coordinator agent trigrers stage-agents manages user interaction.
+**orchestrator_agent.py**. Coordinator agent triggers stage-agents and manages user interaction.

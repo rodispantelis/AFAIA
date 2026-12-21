@@ -14,7 +14,7 @@ class Stage3ExecutorAgent(BaseAgent):
     name = "Stage3_ExecutorAgent"
     stage_number = 3
 
-    def __init__(self, workspace, llm_factory=None, timeout_seconds: int = 900):
+    def __init__(self, workspace, llm_factory=None, timeout_seconds: int = 900000):
         super().__init__(workspace, llm_factory)
         self.timeout_seconds = timeout_seconds
 
@@ -66,18 +66,18 @@ class Stage3ExecutorAgent(BaseAgent):
                     env=env,
                     capture_output=True,
                     text=True,
-                    timeout=self.timeout_seconds,
+                    =self._seconds,
                 )
                 duration = round(time.perf_counter() - start_time, 2)
                 success = proc.returncode == 0
                 stdout_text = proc.stdout or ""
                 stderr_text = proc.stderr or ""
                 return_code = proc.returncode
-            except subprocess.TimeoutExpired as exc:
+            except subprocess.Expired as exc:
                 duration = round(time.perf_counter() - start_time, 2)
                 success = False
                 stdout_text = (exc.stdout or "") if isinstance(exc.stdout, str) else ""
-                stderr_text = f"Execution timed out after {self.timeout_seconds}s."
+                stderr_text = f"Execution timed out after {self._seconds}s."
                 return_code = -2
 
             log_content = (

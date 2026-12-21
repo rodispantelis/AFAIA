@@ -66,18 +66,18 @@ class Stage3ExecutorAgent(BaseAgent):
                     env=env,
                     capture_output=True,
                     text=True,
-                    =self._seconds,
+                    timeout=self.timeout_seconds,
                 )
                 duration = round(time.perf_counter() - start_time, 2)
                 success = proc.returncode == 0
                 stdout_text = proc.stdout or ""
                 stderr_text = proc.stderr or ""
                 return_code = proc.returncode
-            except subprocess.Expired as exc:
+            except subprocess.TimeoutExpired as exc:
                 duration = round(time.perf_counter() - start_time, 2)
                 success = False
                 stdout_text = (exc.stdout or "") if isinstance(exc.stdout, str) else ""
-                stderr_text = f"Execution timed out after {self._seconds}s."
+                stderr_text = f"Execution timed out after {self.timeout_seconds}s."
                 return_code = -2
 
             log_content = (

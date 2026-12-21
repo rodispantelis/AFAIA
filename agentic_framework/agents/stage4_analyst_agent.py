@@ -214,7 +214,7 @@ class Stage4AnalystAgent(BaseAgent):
             env=env,
             capture_output=True,
             text=True,
-            timeout=900,
+            timeout=900000,
         )
 
     def run(self, message: AgentMessage) -> AgentMessage:

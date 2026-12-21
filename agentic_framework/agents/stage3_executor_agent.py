@@ -14,7 +14,7 @@ class Stage3ExecutorAgent(BaseAgent):
     name = "Stage3_ExecutorAgent"
     stage_number = 3
 
-    def __init__(self, workspace, llm_factory=None, timeout_seconds: int = 900):
+    def __init__(self, workspace, llm_factory=None, timeout_seconds: int = 900000):
         super().__init__(workspace, llm_factory)
         self.timeout_seconds = timeout_seconds
 
